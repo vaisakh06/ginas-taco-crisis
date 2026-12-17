@@ -1,6 +1,7 @@
 import Phaser from 'phaser'
 import { GameConfig } from '../config/GameConfig'
 import { cssColor } from '../utils/color'
+import { REQUIRED_TOUCH_POINTERS, TouchState, releaseTouch } from '../state/TouchInputState'
 
 export interface InputSnapshot {
   left: boolean
@@ -46,7 +47,7 @@ const KEY_CODES: Record<KeyName, number> = {
 export class InputSystem {
   private readonly keyboard: Phaser.Input.Keyboard.KeyboardPlugin
   private readonly keys: Record<KeyName, Phaser.Input.Keyboard.Key>
-  private readonly touch = { left: false, right: false, jump: false }
+  private touch: TouchState = releaseTouch()
   private readonly touchObjects: Phaser.GameObjects.GameObject[] = []
   private readonly snapshot: InputSnapshot = {
     left: false,
@@ -80,6 +81,11 @@ export class InputSystem {
     // Keep arrows/space from scrolling the page while playing.
     keyboard.addCapture(Object.values(KEY_CODES))
     this.keys = keyboard.addKeys(KEY_CODES) as Record<KeyName, Phaser.Input.Keyboard.Key>
+
+    // Independent pointers allow moving and jumping at the same time.
+    if (scene.input.manager.pointersTotal < REQUIRED_TOUCH_POINTERS) {
+      scene.input.addPointer(REQUIRED_TOUCH_POINTERS - scene.input.manager.pointersTotal)
+    }
 
     window.addEventListener('blur', this.onBlur)
     document.addEventListener('visibilitychange', this.onVisibility)
@@ -119,9 +125,7 @@ export class InputSystem {
 
   reset(): void {
     this.keyboard.resetKeys()
-    this.touch.left = false
-    this.touch.right = false
-    this.touch.jump = false
+    this.touch = releaseTouch()
     this.jumpQueued = false
     this.dashQueued = false
     this.pauseQueued = false
@@ -147,17 +151,20 @@ export class InputSystem {
   }
 
   private createTouchControls(): void {
+    const palette = GameConfig.palette
     const addButton = (
       x: number,
       y: number,
       width: number,
+      height: number,
       label: string,
+      color: number,
       onDown: () => void,
       onUp: () => void,
     ): void => {
       const background = this.scene.add
-        .rectangle(x, y, width, 26, GameConfig.palette.lilac, 0.45)
-        .setStrokeStyle(1, GameConfig.palette.cream, 0.8)
+        .rectangle(x, y, width, height, color, 0.72)
+        .setStrokeStyle(2, palette.cream, 0.95)
         .setScrollFactor(0)
         .setDepth(1000)
         .setInteractive()
@@ -165,8 +172,8 @@ export class InputSystem {
       const text = this.scene.add
         .text(x, y, label, {
           fontFamily: 'monospace',
-          fontSize: '10px',
-          color: cssColor(GameConfig.palette.darkPurple),
+          fontSize: '11px',
+          color: cssColor(palette.darkPurple),
         })
         .setOrigin(0.5)
         .setScrollFactor(0)
@@ -176,66 +183,42 @@ export class InputSystem {
       background.on('pointerup', onUp)
       background.on('pointerout', onUp)
       background.on('pointerupoutside', onUp)
+      background.on('pointercancel', onUp)
 
       this.touchObjects.push(background, text)
     }
 
-    addButton(
-      40,
-      242,
-      36,
-      'LEFT',
-      () => {
-        this.touch.left = true
-      },
-      () => {
-        this.touch.left = false
-      },
-    )
-    addButton(
-      84,
-      242,
-      36,
-      'RIGHT',
-      () => {
-        this.touch.right = true
-      },
-      () => {
-        this.touch.right = false
-      },
-    )
-    addButton(
-      240,
-      242,
-      68,
-      'USE',
-      () => {
-        this.interactQueued = true
-      },
-      () => {},
-    )
-    addButton(
-      396,
-      242,
-      48,
-      'DASH',
-      () => {
-        this.dashQueued = true
-      },
-      () => {},
-    )
-    addButton(
-      450,
-      242,
-      48,
-      'JUMP',
-      () => {
-        this.touch.jump = true
-        this.jumpQueued = true
-      },
-      () => {
-        this.touch.jump = false
-      },
-    )
+    const left = (): void => {
+      this.touch.left = true
+    }
+    const right = (): void => {
+      this.touch.right = true
+    }
+    const releaseLeft = (): void => {
+      this.touch.left = false
+    }
+    const releaseRight = (): void => {
+      this.touch.right = false
+    }
+
+    addButton(44, 230, 58, 46, '<', GameConfig.palette.lilac, left, releaseLeft)
+    addButton(110, 230, 58, 46, '>', GameConfig.palette.lilac, right, releaseRight)
+
+    addButton(366, 230, 62, 46, 'DASH', GameConfig.palette.tacoShell, () => {
+      this.dashQueued = true
+    }, () => {})
+    addButton(440, 230, 66, 46, 'JUMP', GameConfig.palette.pastelGreen, () => {
+      this.touch.jump = true
+      this.jumpQueued = true
+    }, () => {
+      this.touch.jump = false
+    })
+
+    addButton(240, 230, 62, 28, 'USE', GameConfig.palette.cream, () => {
+      this.interactQueued = true
+    }, () => {})
+    addButton(446, 34, 54, 24, 'II', GameConfig.palette.cream, () => {
+      this.pauseQueued = true
+    }, () => {})
   }
 }

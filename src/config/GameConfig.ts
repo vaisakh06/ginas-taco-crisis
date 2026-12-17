@@ -19,6 +19,9 @@ export const GameConfig = {
     jumpCutMultiplier: 0.45,
     coyoteMs: 100,
     jumpBufferMs: 120,
+    // Minimum upward window before a released jump is cut; short touch taps
+    // used to collapse to a hop.
+    minJumpHoldMs: 90,
     dashSpeed: 520,
     dashMs: 140,
     dashCooldownMs: 600,

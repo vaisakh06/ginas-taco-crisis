@@ -70,6 +70,21 @@ export class MainMenuScene extends Phaser.Scene {
       this.scene.launch(GameConfig.sceneKeys.settings)
     })
 
+    if (this.sys.game.device.fullscreen.available) {
+      this.add
+        .text(width - 6, 6, 'FULLSCREEN', {
+          fontFamily: 'monospace',
+          fontSize: '7px',
+          color: cssColor(GameConfig.palette.cream),
+        })
+        .setOrigin(1, 0)
+        .setInteractive({ useHandCursor: true })
+        .on('pointerdown', () => {
+          if (this.scale.isFullscreen) this.scale.stopFullscreen()
+          else this.scale.startFullscreen()
+        })
+    }
+
     // Developer sandbox entry is stripped from production builds.
     if (import.meta.env.DEV) {
       this.add

@@ -151,6 +151,13 @@ import {
 } from '../src/state/SettingsState.ts'
 import { MUSIC_STEPS, SFX_CATALOG, clampVolume as clampAudioVolume } from '../src/systems/AudioSystem.ts'
 import {
+  REQUIRED_TOUCH_POINTERS,
+  movementDirection,
+  portraitOverlayVisible,
+  releaseTouch,
+  shouldApplyJumpCut,
+} from '../src/state/TouchInputState.ts'
+import {
   defeatAnimationMs,
   selectSentryAnimation,
   sentryFlipX,
@@ -1782,6 +1789,40 @@ motionSave.update((draft) => {
   draft.settings.reducedMotion = true
 })
 check('reduced motion persists', new SaveSystem(KEY, storage).get().settings.reducedMotion === true)
+
+// Mobile input regression
+check('multi-touch pointers configured', REQUIRED_TOUCH_POINTERS >= 2)
+check(
+  'touch release clears every button',
+  Object.values(releaseTouch()).every((value) => value === false),
+)
+check(
+  'touch movement direction',
+  movementDirection({ left: true, right: false, jump: false, dash: false, use: false }) === -1 &&
+    movementDirection({ left: false, right: true, jump: false, dash: false, use: false }) === 1 &&
+    movementDirection({ left: true, right: true, jump: false, dash: false, use: false }) === 0 &&
+    movementDirection({ left: false, right: false, jump: true, dash: false, use: false }) === 0,
+)
+check(
+  'jump cut waits for minimum hold',
+  !shouldApplyJumpCut({ held: false, alreadyCut: false, elapsedSinceJumpMs: 0, minHoldMs: 90 }) &&
+    !shouldApplyJumpCut({ held: false, alreadyCut: false, elapsedSinceJumpMs: 89, minHoldMs: 90 }) &&
+    shouldApplyJumpCut({ held: false, alreadyCut: false, elapsedSinceJumpMs: 90, minHoldMs: 90 }),
+)
+check(
+  'jump cut skipped while held or already cut',
+  !shouldApplyJumpCut({ held: true, alreadyCut: false, elapsedSinceJumpMs: 500, minHoldMs: 90 }) &&
+    !shouldApplyJumpCut({ held: false, alreadyCut: true, elapsedSinceJumpMs: 500, minHoldMs: 90 }),
+)
+check(
+  'minimum jump hold configured',
+  GameConfig.physics.minJumpHoldMs > 0 && GameConfig.physics.coyoteMs === 100 && GameConfig.physics.jumpBufferMs === 120,
+)
+check(
+  'portrait overlay only on touch portrait',
+  portraitOverlayVisible(true, true) && !portraitOverlayVisible(true, false) && !portraitOverlayVisible(false, true),
+)
+check('internal resolution unchanged', GameConfig.view.width === 480 && GameConfig.view.height === 270)
 
 console.log([...results, ...notes].join('\n'))
 const failed = results.filter((line) => line.startsWith('FAIL'))

@@ -11,6 +11,7 @@ import {
 import { prefersReducedMotion } from '../utils/motion'
 import { playEffect } from '../systems/Effects'
 import { playSfx } from '../systems/AudioSystem'
+import { shouldApplyJumpCut } from '../state/TouchInputState'
 
 function approach(current: number, target: number, maxChange: number): number {
   if (current < target) return Math.min(current + maxChange, target)
@@ -36,6 +37,7 @@ export class Player {
   private dead = false
   private nextAfterimageAt = 0
   private wasOnGround = false
+  private jumpStartedAt = -Infinity
 
   constructor(
     scene: Phaser.Scene,
@@ -98,11 +100,20 @@ export class Player {
       this.jumpBufferedUntil = 0
       this.lastGroundedAt = -Infinity
       this.jumpCutApplied = false
+      this.jumpStartedAt = time
       playEffect(this.scene, 'jump', this.gameObject.x, this.gameObject.y + GameConfig.physics.playerHeight / 2)
       playSfx('jump')
     }
 
-    if (!input.jumpHeld && !this.jumpCutApplied && this.body.velocity.y < 0) {
+    if (
+      this.body.velocity.y < 0 &&
+      shouldApplyJumpCut({
+        held: input.jumpHeld,
+        alreadyCut: this.jumpCutApplied,
+        elapsedSinceJumpMs: time - this.jumpStartedAt,
+        minHoldMs: GameConfig.physics.minJumpHoldMs,
+      })
+    ) {
       this.body.setVelocityY(this.body.velocity.y * GameConfig.physics.jumpCutMultiplier)
       this.jumpCutApplied = true
     }
@@ -145,6 +156,7 @@ export class Player {
     this.currentAnimation = null
     this.nextAfterimageAt = 0
     this.wasOnGround = false
+    this.jumpStartedAt = -Infinity
 
     if (this.visual) {
       this.gameObject.setVisible(false)
