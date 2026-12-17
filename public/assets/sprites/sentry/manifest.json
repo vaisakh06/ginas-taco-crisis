@@ -1,0 +1,30 @@
+{
+  "idle": {
+    "file": "sentry-idle.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 4,
+    "feetRow": 41
+  },
+  "patrol": {
+    "file": "sentry-patrol.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 6,
+    "feetRow": 41
+  },
+  "alert": {
+    "file": "sentry-alert.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 3,
+    "feetRow": 41
+  },
+  "defeat": {
+    "file": "sentry-defeat.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 4,
+    "feetRow": 41
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "tileSize": 32,
+  "assets": [
+    {
+      "key": "wall-1",
+      "file": "wall-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-2",
+      "file": "wall-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-3",
+      "file": "wall-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-4",
+      "file": "wall-4.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-5",
+      "file": "wall-5.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-detail-1",
+      "file": "wall-detail-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-detail-2",
+      "file": "wall-detail-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-detail-3",
+      "file": "wall-detail-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "floor-1",
+      "file": "floor-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "floor-2",
+      "file": "floor-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "floor-3",
+      "file": "floor-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "floor-4",
+      "file": "floor-4.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "floor-5",
+      "file": "floor-5.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-1",
+      "file": "ledge-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-2",
+      "file": "ledge-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-3",
+      "file": "ledge-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "counter",
+      "file": "counter.png",
+      "width": 134,
+      "height": 76,
+      "category": "prop"
+    },
+    {
+      "key": "stove",
+      "file": "stove.png",
+      "width": 92,
+      "height": 48,
+      "category": "prop"
+    },
+    {
+      "key": "hood",
+      "file": "hood.png",
+      "width": 52,
+      "height": 36,
+      "category": "prop"
+    },
+    {
+      "key": "utensils",
+      "file": "utensils.png",
+      "width": 38,
+      "height": 27,
+      "category": "prop"
+    },
+    {
+      "key": "fridge",
+      "file": "fridge.png",
+      "width": 56,
+      "height": 86,
+      "category": "prop"
+    },
+    {
+      "key": "ingredient-shelf",
+      "file": "ingredient-shelf.png",
+      "width": 78,
+      "height": 64,
+      "category": "prop"
+    },
+    {
+      "key": "dish-shelf",
+      "file": "dish-shelf.png",
+      "width": 70,
+      "height": 66,
+      "category": "prop"
+    },
+    {
+      "key": "prep-table",
+      "file": "prep-table.png",
+      "width": 78,
+      "height": 50,
+      "category": "prop"
+    },
+    {
+      "key": "crates",
+      "file": "crates.png",
+      "width": 54,
+      "height": 50,
+      "category": "prop"
+    },
+    {
+      "key": "menu",
+      "file": "menu.png",
+      "width": 85,
+      "height": 78,
+      "category": "prop"
+    },
+    {
+      "key": "poster-happiness",
+      "file": "poster-happiness.png",
+      "width": 48,
+      "height": 66,
+      "category": "prop"
+    },
+    {
+      "key": "poster-meow",
+      "file": "poster-meow.png",
+      "width": 46,
+      "height": 71,
+      "category": "prop"
+    },
+    {
+      "key": "taco-picture",
+      "file": "taco-picture.png",
+      "width": 48,
+      "height": 38,
+      "category": "prop"
+    },
+    {
+      "key": "paw-banner",
+      "file": "paw-banner.png",
+      "width": 40,
+      "height": 51,
+      "category": "prop"
+    },
+    {
+      "key": "tulip-picture",
+      "file": "tulip-picture.png",
+      "width": 36,
+      "height": 46,
+      "category": "prop"
+    },
+    {
+      "key": "notice-board",
+      "file": "notice-board.png",
+      "width": 50,
+      "height": 45,
+      "category": "prop"
+    },
+    {
+      "key": "booth",
+      "file": "booth.png",
+      "width": 92,
+      "height": 50,
+      "category": "prop"
+    },
+    {
+      "key": "table",
+      "file": "table.png",
+      "width": 44,
+      "height": 29,
+      "category": "prop"
+    },
+    {
+      "key": "stool",
+      "file": "stool.png",
+      "width": 27,
+      "height": 31,
+      "category": "prop"
+    },
+    {
+      "key": "bench",
+      "file": "bench.png",
+      "width": 71,
+      "height": 28,
+      "category": "prop"
+    },
+    {
+      "key": "lamp-1",
+      "file": "lamp-1.png",
+      "width": 30,
+      "height": 48,
+      "category": "prop"
+    },
+    {
+      "key": "lamp-2",
+      "file": "lamp-2.png",
+      "width": 28,
+      "height": 42,
+      "category": "prop"
+    },
+    {
+      "key": "string-lights",
+      "file": "string-lights.png",
+      "width": 68,
+      "height": 26,
+      "category": "prop"
+    },
+    {
+      "key": "tulip-pot",
+      "file": "tulip-pot.png",
+      "width": 28,
+      "height": 44,
+      "category": "prop"
+    },
+    {
+      "key": "hanging-plant",
+      "file": "hanging-plant.png",
+      "width": 30,
+      "height": 52,
+      "category": "prop"
+    },
+    {
+      "key": "plant-pot",
+      "file": "plant-pot.png",
+      "width": 32,
+      "height": 50,
+      "category": "prop"
+    }
+  ]
+}

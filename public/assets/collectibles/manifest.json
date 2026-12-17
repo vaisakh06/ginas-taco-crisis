@@ -1,0 +1,152 @@
+{
+  "assets": [
+    {
+      "id": "taco-idle-0",
+      "file": "taco-idle-0.png",
+      "width": 32,
+      "height": 32,
+      "group": "taco"
+    },
+    {
+      "id": "taco-idle-1",
+      "file": "taco-idle-1.png",
+      "width": 32,
+      "height": 32,
+      "group": "taco"
+    },
+    {
+      "id": "taco-idle-2",
+      "file": "taco-idle-2.png",
+      "width": 32,
+      "height": 32,
+      "group": "taco"
+    },
+    {
+      "id": "taco-idle-3",
+      "file": "taco-idle-3.png",
+      "width": 32,
+      "height": 32,
+      "group": "taco"
+    },
+    {
+      "id": "tulip-idle-0",
+      "file": "tulip-idle-0.png",
+      "width": 32,
+      "height": 32,
+      "group": "tulip"
+    },
+    {
+      "id": "tulip-idle-1",
+      "file": "tulip-idle-1.png",
+      "width": 32,
+      "height": 32,
+      "group": "tulip"
+    },
+    {
+      "id": "tulip-idle-2",
+      "file": "tulip-idle-2.png",
+      "width": 32,
+      "height": 32,
+      "group": "tulip"
+    },
+    {
+      "id": "tulip-idle-3",
+      "file": "tulip-idle-3.png",
+      "width": 32,
+      "height": 32,
+      "group": "tulip"
+    },
+    {
+      "id": "checkpoint-inactive",
+      "file": "checkpoint-inactive.png",
+      "width": 48,
+      "height": 64,
+      "group": "checkpoint"
+    },
+    {
+      "id": "checkpoint-active",
+      "file": "checkpoint-active.png",
+      "width": 48,
+      "height": 64,
+      "group": "checkpoint"
+    },
+    {
+      "id": "dust-0",
+      "file": "dust-0.png",
+      "width": 32,
+      "height": 32,
+      "group": "dust"
+    },
+    {
+      "id": "dust-1",
+      "file": "dust-1.png",
+      "width": 32,
+      "height": 32,
+      "group": "dust"
+    },
+    {
+      "id": "dust-2",
+      "file": "dust-2.png",
+      "width": 32,
+      "height": 32,
+      "group": "dust"
+    },
+    {
+      "id": "dust-3",
+      "file": "dust-3.png",
+      "width": 32,
+      "height": 32,
+      "group": "dust"
+    },
+    {
+      "id": "sparkle-0",
+      "file": "sparkle-0.png",
+      "width": 32,
+      "height": 32,
+      "group": "sparkle"
+    },
+    {
+      "id": "sparkle-1",
+      "file": "sparkle-1.png",
+      "width": 32,
+      "height": 32,
+      "group": "sparkle"
+    },
+    {
+      "id": "sparkle-2",
+      "file": "sparkle-2.png",
+      "width": 32,
+      "height": 32,
+      "group": "sparkle"
+    },
+    {
+      "id": "sparkle-3",
+      "file": "sparkle-3.png",
+      "width": 32,
+      "height": 32,
+      "group": "sparkle"
+    },
+    {
+      "id": "petals",
+      "file": "petals.png",
+      "width": 32,
+      "height": 32,
+      "group": "effect"
+    },
+    {
+      "id": "paw-burst",
+      "file": "paw-burst.png",
+      "width": 32,
+      "height": 32,
+      "group": "effect"
+    },
+    {
+      "id": "ghost",
+      "file": "ghost.png",
+      "width": 32,
+      "height": 32,
+      "group": "effect"
+    }
+  ],
+  "notes": "Individual frames; visual-only. Approximate background removal from concept artwork. Idle frames 8 FPS; effects optional."
+}

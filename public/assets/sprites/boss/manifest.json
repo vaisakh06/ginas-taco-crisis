@@ -1,0 +1,51 @@
+{
+  "idle": {
+    "file": "boss-idle.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 4,
+    "feetRow": 57
+  },
+  "warning": {
+    "file": "boss-warning.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 3,
+    "feetRow": 57
+  },
+  "toss": {
+    "file": "boss-toss.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 4,
+    "feetRow": 57
+  },
+  "charge": {
+    "file": "boss-charge.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 6,
+    "feetRow": 57
+  },
+  "fakeout": {
+    "file": "boss-fakeout.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 4,
+    "feetRow": 57
+  },
+  "recovery": {
+    "file": "boss-recovery.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 4,
+    "feetRow": 57
+  },
+  "defeat": {
+    "file": "boss-defeat.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frameCount": 6,
+    "feetRow": 57
+  }
+}

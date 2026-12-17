@@ -1,0 +1,299 @@
+{
+  "tileSize": 32,
+  "assets": [
+    {
+      "key": "stone-brick",
+      "file": "stone-brick.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "stone-cracked",
+      "file": "stone-cracked.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "royal-diamond",
+      "file": "royal-diamond.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "royal-carpet",
+      "file": "royal-carpet.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-stone",
+      "file": "ledge-stone.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-gold-1",
+      "file": "ledge-gold-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-gold-2",
+      "file": "ledge-gold-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "ledge-drape",
+      "file": "ledge-drape.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-stone",
+      "file": "wall-stone.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-gold",
+      "file": "wall-gold.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "wall-ornate",
+      "file": "wall-ornate.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "banner-tall",
+      "file": "banner-tall.png",
+      "width": 43,
+      "height": 86,
+      "category": "prop"
+    },
+    {
+      "key": "pillar-ivy",
+      "file": "pillar-ivy.png",
+      "width": 32,
+      "height": 79,
+      "category": "prop"
+    },
+    {
+      "key": "throne-arch",
+      "file": "throne-arch.png",
+      "width": 138,
+      "height": 148,
+      "category": "prop"
+    },
+    {
+      "key": "pillar",
+      "file": "pillar.png",
+      "width": 36,
+      "height": 80,
+      "category": "prop"
+    },
+    {
+      "key": "banner-royal",
+      "file": "banner-royal.png",
+      "width": 35,
+      "height": 84,
+      "category": "prop"
+    },
+    {
+      "key": "brazier",
+      "file": "brazier.png",
+      "width": 45,
+      "height": 63,
+      "category": "prop"
+    },
+    {
+      "key": "pillar-short",
+      "file": "pillar-short.png",
+      "width": 38,
+      "height": 61,
+      "category": "prop"
+    },
+    {
+      "key": "crate-stack",
+      "file": "crate-stack.png",
+      "width": 56,
+      "height": 54,
+      "category": "prop"
+    },
+    {
+      "key": "taco-crate",
+      "file": "taco-crate.png",
+      "width": 56,
+      "height": 63,
+      "category": "prop"
+    },
+    {
+      "key": "barrel-wide",
+      "file": "barrel-wide.png",
+      "width": 42,
+      "height": 46,
+      "category": "prop"
+    },
+    {
+      "key": "barrel-tall",
+      "file": "barrel-tall.png",
+      "width": 38,
+      "height": 46,
+      "category": "prop"
+    },
+    {
+      "key": "treasure-chest",
+      "file": "treasure-chest.png",
+      "width": 67,
+      "height": 42,
+      "category": "prop"
+    },
+    {
+      "key": "small-box",
+      "file": "small-box.png",
+      "width": 34,
+      "height": 19,
+      "category": "prop"
+    },
+    {
+      "key": "taco-sack-crates",
+      "file": "taco-sack-crates.png",
+      "width": 74,
+      "height": 66,
+      "category": "prop"
+    },
+    {
+      "key": "taco-cart",
+      "file": "taco-cart.png",
+      "width": 72,
+      "height": 80,
+      "category": "prop"
+    },
+    {
+      "key": "banner-taco",
+      "file": "banner-taco.png",
+      "width": 40,
+      "height": 49,
+      "category": "prop"
+    },
+    {
+      "key": "banner-crown",
+      "file": "banner-crown.png",
+      "width": 42,
+      "height": 48,
+      "category": "prop"
+    },
+    {
+      "key": "banner-narrow",
+      "file": "banner-narrow.png",
+      "width": 28,
+      "height": 48,
+      "category": "prop"
+    },
+    {
+      "key": "royal-drape",
+      "file": "royal-drape.png",
+      "width": 51,
+      "height": 37,
+      "category": "prop"
+    },
+    {
+      "key": "balustrade",
+      "file": "balustrade.png",
+      "width": 99,
+      "height": 47,
+      "category": "prop"
+    },
+    {
+      "key": "rope-fence",
+      "file": "rope-fence.png",
+      "width": 46,
+      "height": 36,
+      "category": "prop"
+    },
+    {
+      "key": "gold-post",
+      "file": "gold-post.png",
+      "width": 22,
+      "height": 50,
+      "category": "prop"
+    },
+    {
+      "key": "crown",
+      "file": "crown.png",
+      "width": 36,
+      "height": 22,
+      "category": "prop"
+    },
+    {
+      "key": "taco-plaque",
+      "file": "taco-plaque.png",
+      "width": 38,
+      "height": 25,
+      "category": "prop"
+    },
+    {
+      "key": "flower-urn",
+      "file": "flower-urn.png",
+      "width": 38,
+      "height": 50,
+      "category": "prop"
+    },
+    {
+      "key": "ivy-planter",
+      "file": "ivy-planter.png",
+      "width": 51,
+      "height": 46,
+      "category": "prop"
+    },
+    {
+      "key": "tulip-planter",
+      "file": "tulip-planter.png",
+      "width": 48,
+      "height": 38,
+      "category": "prop"
+    },
+    {
+      "key": "hanging-ivy",
+      "file": "hanging-ivy.png",
+      "width": 48,
+      "height": 64,
+      "category": "prop"
+    },
+    {
+      "key": "lamp-post",
+      "file": "lamp-post.png",
+      "width": 23,
+      "height": 55,
+      "category": "prop"
+    },
+    {
+      "key": "wall-lamp",
+      "file": "wall-lamp.png",
+      "width": 25,
+      "height": 36,
+      "category": "prop"
+    },
+    {
+      "key": "banner-small",
+      "file": "banner-small.png",
+      "width": 30,
+      "height": 44,
+      "category": "prop"
+    }
+  ]
+}

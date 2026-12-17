@@ -1,0 +1,37 @@
+{
+  "idle": {
+    "file": "vaisakh-idle.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 4,
+    "feetRow": 41
+  },
+  "talk": {
+    "file": "vaisakh-talk.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 6,
+    "feetRow": 41
+  },
+  "think": {
+    "file": "vaisakh-think.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 4,
+    "feetRow": 41
+  },
+  "shrug": {
+    "file": "vaisakh-shrug.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 3,
+    "feetRow": 41
+  },
+  "happy": {
+    "file": "vaisakh-happy.png",
+    "frameWidth": 48,
+    "frameHeight": 48,
+    "frameCount": 4,
+    "feetRow": 41
+  }
+}

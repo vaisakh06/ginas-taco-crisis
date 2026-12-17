@@ -1,0 +1,32 @@
+{
+  "idle": {
+    "file": "gina-idle.png",
+    "frames": 4,
+    "frameWidth": 48,
+    "frameHeight": 48
+  },
+  "run": {
+    "file": "gina-run.png",
+    "frames": 6,
+    "frameWidth": 48,
+    "frameHeight": 48
+  },
+  "jump": {
+    "file": "gina-jump.png",
+    "frames": 3,
+    "frameWidth": 48,
+    "frameHeight": 48
+  },
+  "fall": {
+    "file": "gina-fall.png",
+    "frames": 2,
+    "frameWidth": 48,
+    "frameHeight": 48
+  },
+  "dash": {
+    "file": "gina-dash.png",
+    "frames": 4,
+    "frameWidth": 48,
+    "frameHeight": 48
+  }
+}

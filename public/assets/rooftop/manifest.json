@@ -1,0 +1,306 @@
+{
+  "tileSize": 32,
+  "assets": [
+    {
+      "key": "shingle-1",
+      "file": "shingle-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "shingle-2",
+      "file": "shingle-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "shingle-3",
+      "file": "shingle-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "shingle-4",
+      "file": "shingle-4.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "flat-1",
+      "file": "flat-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "flat-2",
+      "file": "flat-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "flat-3",
+      "file": "flat-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "flat-4",
+      "file": "flat-4.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "brick-1",
+      "file": "brick-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "brick-2",
+      "file": "brick-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "brick-3",
+      "file": "brick-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "brick-4",
+      "file": "brick-4.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "parapet-1",
+      "file": "parapet-1.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "parapet-2",
+      "file": "parapet-2.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "parapet-3",
+      "file": "parapet-3.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "parapet-4",
+      "file": "parapet-4.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    {
+      "key": "water-tower-warm",
+      "file": "water-tower-warm.png",
+      "width": 64,
+      "height": 96,
+      "category": "prop"
+    },
+    {
+      "key": "water-tower-lilac",
+      "file": "water-tower-lilac.png",
+      "width": 60,
+      "height": 89,
+      "category": "prop"
+    },
+    {
+      "key": "roof-access",
+      "file": "roof-access.png",
+      "width": 130,
+      "height": 102,
+      "category": "prop"
+    },
+    {
+      "key": "ac-unit",
+      "file": "ac-unit.png",
+      "width": 43,
+      "height": 40,
+      "category": "prop"
+    },
+    {
+      "key": "chimney-double",
+      "file": "chimney-double.png",
+      "width": 40,
+      "height": 50,
+      "category": "prop"
+    },
+    {
+      "key": "chimney-single",
+      "file": "chimney-single.png",
+      "width": 32,
+      "height": 40,
+      "category": "prop"
+    },
+    {
+      "key": "turbine",
+      "file": "turbine.png",
+      "width": 30,
+      "height": 38,
+      "category": "prop"
+    },
+    {
+      "key": "vent-pipe",
+      "file": "vent-pipe.png",
+      "width": 36,
+      "height": 40,
+      "category": "prop"
+    },
+    {
+      "key": "vent-grille",
+      "file": "vent-grille.png",
+      "width": 38,
+      "height": 38,
+      "category": "prop"
+    },
+    {
+      "key": "laundry-1",
+      "file": "laundry-1.png",
+      "width": 159,
+      "height": 67,
+      "category": "prop"
+    },
+    {
+      "key": "laundry-2",
+      "file": "laundry-2.png",
+      "width": 158,
+      "height": 67,
+      "category": "prop"
+    },
+    {
+      "key": "crate-stack",
+      "file": "crate-stack.png",
+      "width": 70,
+      "height": 60,
+      "category": "prop"
+    },
+    {
+      "key": "parapet-steps",
+      "file": "parapet-steps.png",
+      "width": 64,
+      "height": 60,
+      "category": "prop"
+    },
+    {
+      "key": "railing",
+      "file": "railing.png",
+      "width": 54,
+      "height": 28,
+      "category": "prop"
+    },
+    {
+      "key": "lattice-fence",
+      "file": "lattice-fence.png",
+      "width": 38,
+      "height": 29,
+      "category": "prop"
+    },
+    {
+      "key": "rope-fence",
+      "file": "rope-fence.png",
+      "width": 41,
+      "height": 30,
+      "category": "prop"
+    },
+    {
+      "key": "small-bench",
+      "file": "small-bench.png",
+      "width": 38,
+      "height": 30,
+      "category": "prop"
+    },
+    {
+      "key": "tulip-planter",
+      "file": "tulip-planter.png",
+      "width": 46,
+      "height": 36,
+      "category": "prop"
+    },
+    {
+      "key": "ivy-planter",
+      "file": "ivy-planter.png",
+      "width": 50,
+      "height": 43,
+      "category": "prop"
+    },
+    {
+      "key": "leaf-planter",
+      "file": "leaf-planter.png",
+      "width": 34,
+      "height": 42,
+      "category": "prop"
+    },
+    {
+      "key": "garden-trellis",
+      "file": "garden-trellis.png",
+      "width": 44,
+      "height": 48,
+      "category": "prop"
+    },
+    {
+      "key": "plant-pot",
+      "file": "plant-pot.png",
+      "width": 27,
+      "height": 41,
+      "category": "prop"
+    },
+    {
+      "key": "hanging-plant",
+      "file": "hanging-plant.png",
+      "width": 36,
+      "height": 58,
+      "category": "prop"
+    },
+    {
+      "key": "bench",
+      "file": "bench.png",
+      "width": 54,
+      "height": 35,
+      "category": "prop"
+    },
+    {
+      "key": "wood-boxes",
+      "file": "wood-boxes.png",
+      "width": 33,
+      "height": 37,
+      "category": "prop"
+    },
+    {
+      "key": "covered-crate",
+      "file": "covered-crate.png",
+      "width": 32,
+      "height": 33,
+      "category": "prop"
+    },
+    {
+      "key": "sleeping-cat",
+      "file": "sleeping-cat.png",
+      "width": 40,
+      "height": 44,
+      "category": "prop"
+    }
+  ]
+}

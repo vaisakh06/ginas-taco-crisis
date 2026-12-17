@@ -1,0 +1,392 @@
+{
+  "tileWidth": 32,
+  "tileHeight": 32,
+  "atlas": "tileset.png",
+  "columns": 8,
+  "assets": [
+    {
+      "key": "grass-top-1",
+      "file": "grass-top-1.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 0
+    },
+    {
+      "key": "grass-top-2",
+      "file": "grass-top-2.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 1
+    },
+    {
+      "key": "grass-top-3",
+      "file": "grass-top-3.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 2
+    },
+    {
+      "key": "grass-top-4",
+      "file": "grass-top-4.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 3
+    },
+    {
+      "key": "grass-top-5",
+      "file": "grass-top-5.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 4
+    },
+    {
+      "key": "grass-top-6",
+      "file": "grass-top-6.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 5
+    },
+    {
+      "key": "brick-top-1",
+      "file": "brick-top-1.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 6
+    },
+    {
+      "key": "brick-top-2",
+      "file": "brick-top-2.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 7
+    },
+    {
+      "key": "brick-top-3",
+      "file": "brick-top-3.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 8
+    },
+    {
+      "key": "brick-top-4",
+      "file": "brick-top-4.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 9
+    },
+    {
+      "key": "brick-top-5",
+      "file": "brick-top-5.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 10
+    },
+    {
+      "key": "brick-top-6",
+      "file": "brick-top-6.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 11
+    },
+    {
+      "key": "brick-fill-1",
+      "file": "brick-fill-1.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 12
+    },
+    {
+      "key": "brick-fill-2",
+      "file": "brick-fill-2.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 13
+    },
+    {
+      "key": "brick-fill-3",
+      "file": "brick-fill-3.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 14
+    },
+    {
+      "key": "brick-fill-4",
+      "file": "brick-fill-4.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 15
+    },
+    {
+      "key": "brick-fill-5",
+      "file": "brick-fill-5.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 16
+    },
+    {
+      "key": "soil-fill",
+      "file": "soil-fill.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 17
+    },
+    {
+      "key": "wood-platform-1",
+      "file": "wood-platform-1.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 18
+    },
+    {
+      "key": "wood-platform-2",
+      "file": "wood-platform-2.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 19
+    },
+    {
+      "key": "wood-platform-3",
+      "file": "wood-platform-3.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 20
+    },
+    {
+      "key": "wood-platform-4",
+      "file": "wood-platform-4.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 21
+    },
+    {
+      "key": "wood-platform-5",
+      "file": "wood-platform-5.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 22
+    },
+    {
+      "key": "wood-platform-6",
+      "file": "wood-platform-6.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 23
+    },
+    {
+      "key": "wood-platform-7",
+      "file": "wood-platform-7.png",
+      "width": 32,
+      "height": 32,
+      "kind": "platform",
+      "atlasIndex": 24
+    },
+    {
+      "key": "wall-variant-1",
+      "file": "wall-variant-1.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 25
+    },
+    {
+      "key": "wall-variant-2",
+      "file": "wall-variant-2.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 26
+    },
+    {
+      "key": "wall-variant-3",
+      "file": "wall-variant-3.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 27
+    },
+    {
+      "key": "wall-variant-4",
+      "file": "wall-variant-4.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 28
+    },
+    {
+      "key": "wall-variant-5",
+      "file": "wall-variant-5.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 29
+    },
+    {
+      "key": "wall-variant-6",
+      "file": "wall-variant-6.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 30
+    },
+    {
+      "key": "wall-variant-7",
+      "file": "wall-variant-7.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 31
+    },
+    {
+      "key": "wall-variant-8",
+      "file": "wall-variant-8.png",
+      "width": 32,
+      "height": 32,
+      "kind": "terrain",
+      "atlasIndex": 32
+    },
+    {
+      "key": "roof-shingles",
+      "file": "roof-shingles.png",
+      "width": 48,
+      "height": 32,
+      "kind": "decor"
+    },
+    {
+      "key": "roof-ridge",
+      "file": "roof-ridge.png",
+      "width": 64,
+      "height": 40,
+      "kind": "decor"
+    },
+    {
+      "key": "chimney",
+      "file": "chimney.png",
+      "width": 48,
+      "height": 48,
+      "kind": "decor"
+    },
+    {
+      "key": "vent",
+      "file": "vent.png",
+      "width": 40,
+      "height": 40,
+      "kind": "decor"
+    },
+    {
+      "key": "plant-pot",
+      "file": "plant-pot.png",
+      "width": 32,
+      "height": 40,
+      "kind": "decor"
+    },
+    {
+      "key": "tulip-planter",
+      "file": "tulip-planter.png",
+      "width": 48,
+      "height": 40,
+      "kind": "decor"
+    },
+    {
+      "key": "flower-pot",
+      "file": "flower-pot.png",
+      "width": 32,
+      "height": 40,
+      "kind": "decor"
+    },
+    {
+      "key": "vine",
+      "file": "vine.png",
+      "width": 48,
+      "height": 48,
+      "kind": "decor"
+    },
+    {
+      "key": "bench",
+      "file": "bench.png",
+      "width": 64,
+      "height": 40,
+      "kind": "decor"
+    },
+    {
+      "key": "lamp",
+      "file": "lamp.png",
+      "width": 32,
+      "height": 64,
+      "kind": "decor"
+    },
+    {
+      "key": "paw-banner",
+      "file": "paw-banner.png",
+      "width": 32,
+      "height": 48,
+      "kind": "decor"
+    },
+    {
+      "key": "taco-sign",
+      "file": "taco-sign.png",
+      "width": 48,
+      "height": 64,
+      "kind": "decor"
+    },
+    {
+      "key": "menu-board",
+      "file": "menu-board.png",
+      "width": 40,
+      "height": 56,
+      "kind": "decor"
+    },
+    {
+      "key": "wanted-poster",
+      "file": "wanted-poster.png",
+      "width": 40,
+      "height": 56,
+      "kind": "decor"
+    },
+    {
+      "key": "crate",
+      "file": "crate.png",
+      "width": 32,
+      "height": 32,
+      "kind": "decor"
+    },
+    {
+      "key": "ac-unit",
+      "file": "ac-unit.png",
+      "width": 40,
+      "height": 32,
+      "kind": "decor"
+    },
+    {
+      "key": "trash-can",
+      "file": "trash-can.png",
+      "width": 32,
+      "height": 40,
+      "kind": "decor"
+    }
+  ],
+  "notes": "Extracted concept artwork; seams not guaranteed. Decorative assets are non-colliding. Platform art must not determine collision geometry."
+}
